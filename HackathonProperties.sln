@@ -1,0 +1,78 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "1 - Api", "1 - Api", "{80C3C365-F5B0-4057-A3F4-E866308CC26F}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "2 - Domain", "2 - Domain", "{FED47AF2-140C-4B19-9C0E-8F9CDF04E62E}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "3 - Application", "3 - Application", "{0F4FE468-478F-4CA9-91C8-38FA9E303281}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "4 - Infrastructure", "4 - Infrastructure", "{1B1ACE9F-4202-49B1-B170-B42DD4B6DD6A}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "4.1 - Data", "4.1 - Data", "{E318B7F5-40DF-4F33-8D4A-DD1A75210E30}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "4.2 - Security", "4.2 - Security", "{0840AB92-E548-45E3-BD38-132702E386BD}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "HackathonProperties.Security", "src\HackathonProperties.Security\HackathonProperties.Security.csproj", "{A3BA56A9-6088-482F-9E76-131FE3F02D02}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "HackathonProperties.Api", "src\HackathonProperties.Api\HackathonProperties.Api.csproj", "{EFA23AA6-26D2-4866-8B76-CE85AFC9EF61}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "HackathonProperties.Application", "src\HackathonProperties.Application\HackathonProperties.Application.csproj", "{7D08380F-9B12-4073-8EB4-44405723EC8C}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "HackathonProperties.Domain", "src\HackathonProperties.Domain\HackathonProperties.Domain.csproj", "{9DB1EDA8-8F84-4937-9EC8-BC8EF5695DE0}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "HackathonProperties.Data", "src\HackathonProperties.Data\HackathonProperties.Data.csproj", "{113C33A6-0402-4C91-B646-4A3B84998ECE}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "4.3 - CrossCutting", "4.3 - CrossCutting", "{728E7A16-C5FE-4811-9CBC-D73D4800212F}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "HackathonProperties.Users", "src\HackathonProperties.Users\HackathonProperties.Users.csproj", "{56C3A989-01C8-4FAD-9662-12CE5F5672F2}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "HackathonProperties.Auth", "src\HackathonProperties.Auth\HackathonProperties.Auth.csproj", "{50DAC194-95C3-4516-BD71-7FBFF7834D2E}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{E318B7F5-40DF-4F33-8D4A-DD1A75210E30} = {1B1ACE9F-4202-49B1-B170-B42DD4B6DD6A}
+		{0840AB92-E548-45E3-BD38-132702E386BD} = {1B1ACE9F-4202-49B1-B170-B42DD4B6DD6A}
+		{A3BA56A9-6088-482F-9E76-131FE3F02D02} = {0840AB92-E548-45E3-BD38-132702E386BD}
+		{EFA23AA6-26D2-4866-8B76-CE85AFC9EF61} = {80C3C365-F5B0-4057-A3F4-E866308CC26F}
+		{7D08380F-9B12-4073-8EB4-44405723EC8C} = {0F4FE468-478F-4CA9-91C8-38FA9E303281}
+		{9DB1EDA8-8F84-4937-9EC8-BC8EF5695DE0} = {FED47AF2-140C-4B19-9C0E-8F9CDF04E62E}
+		{113C33A6-0402-4C91-B646-4A3B84998ECE} = {E318B7F5-40DF-4F33-8D4A-DD1A75210E30}
+		{728E7A16-C5FE-4811-9CBC-D73D4800212F} = {1B1ACE9F-4202-49B1-B170-B42DD4B6DD6A}
+		{56C3A989-01C8-4FAD-9662-12CE5F5672F2} = {728E7A16-C5FE-4811-9CBC-D73D4800212F}
+		{50DAC194-95C3-4516-BD71-7FBFF7834D2E} = {728E7A16-C5FE-4811-9CBC-D73D4800212F}
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{A3BA56A9-6088-482F-9E76-131FE3F02D02}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A3BA56A9-6088-482F-9E76-131FE3F02D02}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A3BA56A9-6088-482F-9E76-131FE3F02D02}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A3BA56A9-6088-482F-9E76-131FE3F02D02}.Release|Any CPU.Build.0 = Release|Any CPU
+		{EFA23AA6-26D2-4866-8B76-CE85AFC9EF61}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{EFA23AA6-26D2-4866-8B76-CE85AFC9EF61}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{EFA23AA6-26D2-4866-8B76-CE85AFC9EF61}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{EFA23AA6-26D2-4866-8B76-CE85AFC9EF61}.Release|Any CPU.Build.0 = Release|Any CPU
+		{7D08380F-9B12-4073-8EB4-44405723EC8C}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{7D08380F-9B12-4073-8EB4-44405723EC8C}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{7D08380F-9B12-4073-8EB4-44405723EC8C}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{7D08380F-9B12-4073-8EB4-44405723EC8C}.Release|Any CPU.Build.0 = Release|Any CPU
+		{9DB1EDA8-8F84-4937-9EC8-BC8EF5695DE0}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{9DB1EDA8-8F84-4937-9EC8-BC8EF5695DE0}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{9DB1EDA8-8F84-4937-9EC8-BC8EF5695DE0}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{9DB1EDA8-8F84-4937-9EC8-BC8EF5695DE0}.Release|Any CPU.Build.0 = Release|Any CPU
+		{113C33A6-0402-4C91-B646-4A3B84998ECE}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{113C33A6-0402-4C91-B646-4A3B84998ECE}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{113C33A6-0402-4C91-B646-4A3B84998ECE}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{113C33A6-0402-4C91-B646-4A3B84998ECE}.Release|Any CPU.Build.0 = Release|Any CPU
+		{56C3A989-01C8-4FAD-9662-12CE5F5672F2}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{56C3A989-01C8-4FAD-9662-12CE5F5672F2}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{56C3A989-01C8-4FAD-9662-12CE5F5672F2}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{56C3A989-01C8-4FAD-9662-12CE5F5672F2}.Release|Any CPU.Build.0 = Release|Any CPU
+		{50DAC194-95C3-4516-BD71-7FBFF7834D2E}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{50DAC194-95C3-4516-BD71-7FBFF7834D2E}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{50DAC194-95C3-4516-BD71-7FBFF7834D2E}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{50DAC194-95C3-4516-BD71-7FBFF7834D2E}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal
