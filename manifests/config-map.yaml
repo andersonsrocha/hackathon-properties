@@ -1,0 +1,11 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: propertie-config
+data:
+  JWT_ISSUER: https://localhost:7054/
+  JWT_AUDIENCE: https://localhost:7054/
+  CLIENT_ID: 253f4eea-127b-4e5e-ab23-9617b354a70c
+  AUTHORITY: http://user-service/api/auth
+  USER_ENDPOINT: http://user-service/api/users
+  ENVIRONMENT: Production

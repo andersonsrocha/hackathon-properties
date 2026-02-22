@@ -13,7 +13,7 @@ public static class AuthServiceExtensions
         services
             .AddOptions<AuthServiceOptions>()
             .Bind(configuration.GetSection("Services:AuthService"))
-            .Validate(o => Uri.IsWellFormedUriString(o.BaseUrl, UriKind.Absolute), "AuthService BaseUrl inválida")
+            .Validate(o => Uri.IsWellFormedUriString(o.BaseUrl, UriKind.Absolute), "AuthService BaseUrl invalid")
             .ValidateOnStart();
         services.AddTransient<AuthenticatedHttpClientHandler>();
         services.AddHttpClient<IAuthService, AuthService>((sp, client) =>

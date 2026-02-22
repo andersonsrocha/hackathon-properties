@@ -11,8 +11,8 @@ public class AutoMapperProfile : Profile
     {
         CreateMap<Property, PropertyDto>();
         CreateMap<Plot, PlotDto>()
-            .ForMember(dest => dest.Crop, opt => opt.MapFrom(src => new CropDto((int)src.Crop, src.Crop.GetDescription())));
-        CreateMap<Crop, CropDto>()
+            .ForMember(dest => dest.Crop, opt => opt.MapFrom(src => new NameIdDto((int)src.Crop, src.Crop.GetDescription())));
+        CreateMap<Crop, NameIdDto>()
             .ForMember(dest => dest.Id, opt => opt.MapFrom(src => (int)src))
             .ForMember(dest => dest.Description, opt => opt.MapFrom(src => src.GetDescription()));
     }

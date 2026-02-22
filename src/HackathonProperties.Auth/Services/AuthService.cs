@@ -2,12 +2,11 @@
 using HackathonProperties.Auth.Interfaces;
 using HackathonProperties.Domain.Dto;
 using HackathonProperties.Auth.Models;
-using Microsoft.AspNetCore.Http;
 using Microsoft.Extensions.Logging;
 
 namespace HackathonProperties.Auth.Services;
 
-public class AuthService(HttpClient httpClient, IHttpContextAccessor httpContextAccessor, ILogger<AuthService> logger) : IAuthService
+public class AuthService(HttpClient httpClient, ILogger<AuthService> logger) : IAuthService
 {
     public async Task<LoginDto?> Token(LoginServiceRequest request, CancellationToken cancellationToken)
     {

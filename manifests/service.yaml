@@ -1,0 +1,15 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: propertie-service
+  labels:
+    app: propertie-service
+spec:
+  selector:
+    app: propertie
+  ports:
+    - protocol: TCP
+      port: 80
+      targetPort: 8080
+      nodePort: 30081
+  type: NodePort
