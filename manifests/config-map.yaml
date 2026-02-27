@@ -1,7 +1,7 @@
 apiVersion: v1
 kind: ConfigMap
 metadata:
-  name: propertie-config
+  name: property-config
 data:
   JWT_ISSUER: https://localhost:7054/
   JWT_AUDIENCE: https://localhost:7054/

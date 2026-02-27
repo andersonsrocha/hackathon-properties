@@ -35,7 +35,14 @@ public static class SecurityExtension
             });
 
         services.AddAuthorizationBuilder()
-            .AddPolicy("Admin", policy => policy.RequireRole("Admin"))
-            .AddPolicy("User", policy => policy.RequireRole("Admin", "User"));
+            .AddPolicy("Admin", policy => policy.RequireAssertion(ctx =>
+                ctx.User.IsInRole("Admin") ||
+                ctx.User.HasClaim("token_type", "service")
+            ))
+            .AddPolicy("User", policy => policy.RequireAssertion(ctx =>
+                ctx.User.IsInRole("Admin") ||
+                ctx.User.IsInRole("User") ||
+                ctx.User.HasClaim("token_type", "service")
+            ));
     }
 }
